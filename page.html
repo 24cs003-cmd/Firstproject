@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Delicious handmade momos. Order veg and non-veg momos online.">
+    <title>Magic Momo</title>
+    <link rel="icon" href="momo.png">
+    <link rel="stylesheet" href="app.css">
+</head>
+
+<body>
+
+   
+    <header class="navbar-header">
+        <div class="navbar-container">
+         
+            <div class="site-branding">
+                <h1></h1>
+               
+            </div>
+
+        
+            <nav class="navbar">
+                <ul class="nav-list">
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="signup.html">Order Now</a></li>
+                    <li><a href="signup.html">sign in</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+ 
+    <main class="container">
+<marquee> <p><em>Fresh - Hot - Handmade Momos</em></p></marquee>
+       
+        <section id="menu">
+            <h2>Our Menu</h2>
+
+            <div class="card-grid">
+                <article class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm5zY0Ok5rsrjbc5zzZ7qpuxPiVwTE_GmNKw&s" alt="Veg Momo">
+                    <h3>mobile case</h3>
+                    <p>Nothing Phone (2A) Back Cover Case | Fusion X - Black</p>
+                    <p class="price">Rs.399</p>
+                </article>
+                <article class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcHRGt6ESlbve9NrNIhzX54CC5Ll9GVbu7Xg&s" alt="Chicken Momo">
+                    <h3>Tshirt</h3>
+                    <p>Black || Stylish Tshirts || 100% Cotton || Best T-Shirt For Men's</p>
+                    <p class="price">Rs.1000</p>
+                </article>
+                <article class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQECveQQQW5JSZeQ-VnNAxWXWIz5FZavanOnK9zQSXPLMJpaymiGsxn_HpwwTp3FqPN7wuK3R2xxdDP7NrZFvitXDZ-hVTIliRD2gsO3ao" alt="Fried Momo">
+                    <h3>watch</h3>
+                    <p>Casio Enticer Men Analog Watc</p>
+                    <p class="price">Rs.5001</p>
+                </article>
+                <article class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQQe7rtQPsg0Egct-k_bKg9PHi-bgPKB3BC1rXeNmv3yueOni73N4EJiY4JMp0RuZ_i7OLmWC8x7wncgiFQJXAOv3uOhwaHifC4UWu-CikudDEu4amzw6QJ3Q" alt="Paneer Momo">
+                    <h3>Shoes</h3>
+                    <p>sian Men's THUNDER-07 Sneakers</p>
+                    <p class="price">Rs.1400</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>About Us</h2>
+            <p>
+                <strong>Magic Momo</strong> serves authentic Himalayan-style momos
+                using fresh ingredients and traditional recipes.
+            </p>
+                   <p>Momo is a type of steamed filled dumpling in Tibetan and Nepali cuisine that is also popular in neighbouring Bhutan, Bangladesh and India. The majority of Tibetan momo is half-moon in shape like jiaozi, while Nepali momo is normally round like baozi. Momo is usually served with a sauce known as achar influenced by the spices and herbs used within many South Asian cuisines. It can also be used in soup, as in jhol momo and mokthuk.        Momo is a type of steamed filled dumpling in Tibetan and Nepali cuisine that is also popular in neighbouring Bhutan, Bangladesh and India. The majority of Tibetan momo is half-moon in shape like jiaozi, while Nepali momo is normally round like baozi. Momo is usually served with a sauce known as achar influenced by the spices and herbs used within many South Asian cuisines. It can also be used in soup, as in jhol momo and mokthuk.</p>
+        </section>
+
+      
+        <section id="order">
+            <h2>Order iteam</h2>
+            <form class="order-form">
+                <p>
+                    Customer Name:
+                    <input type="text" placeholder="Enter your name" required>
+                </p>
+                <p>
+                    Email:
+                    <input type="email" placeholder="Enter your email" required>
+                </p>
+                <p>
+                    Mobile Number:
+                    <input type="tel" placeholder="Enter mobile number" required>
+                </p>
+                <p>
+                    Select Momo Type:
+                    <select required>
+                        <option disabled selected hidden>Choose iteam</option>
+                        <option>mobile case</option>
+                        <option>Tshirt</option>
+                        <option>watch</option>
+                        <option>shoes</option>
+                    </select>
+                </p>
+                <p>
+                    Quantity:
+                    <input type="number" min="1" placeholder="Enter quantity" required>
+                </p>
+               <p>
+    Payment Method:
+    <label><input type="radio" name="payment" value="card" required>Card</label>
+    <label><input type="radio" name="payment" value="upi">UPI</label>
+    <label><input type="radio" name="payment" value="cash">Cash</label>
+</p>
+
+<p>
+    Extra Add-ons:
+    <label><input type="checkbox" name="addon" value="sauce">Sauce</label>
+    <label><input type="checkbox" name="addon" value="mayonnaise">Mayonnaise</label>
+    <label><input type="checkbox" name="addon" value="drink">SoftDrink</label>
+</p>
+
+                <p>
+                    Delivery Address:
+                    <textarea placeholder="Enter delivery address" required></textarea>
+                </p>
+                <p>
+                    Feedback / Instructions:
+                    <textarea placeholder="Additional instructions"></textarea>
+                </p>
+                <p>
+                    <button class="btn primary">Place Order</button>
+                    <button type="reset" class="btn secondary">Cancel</button>
+                </p>
+            </form>
+        </section>
+    </main>
+  
+    <footer id="contact" class="site-footer">
+        <p>Contact: magicmomo@mail.com</p>
+        <p>&copy; 2025 Magic Momo. All rights reserved.</p>
+        <p>Made with &lt;3 for momo lovers</p>
+    </footer>
+
+</body>
+</html>
